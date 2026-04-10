@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HubSpot メールHTML 整形</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #fff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0969da;
+      --accent-hover: #0550ae;
+      --danger: #cf222e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15px;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+    header {
+      padding: 1.25rem 1.5rem;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+    header p {
+      margin: 0.35rem 0 0;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem 2rem;
+      display: grid;
+      gap: 1rem;
+    }
+    @media (min-width: 900px) {
+      main {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .panel h2 {
+      margin: 0;
+      padding: 0.65rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      background: #f6f8fa;
+    }
+    textarea {
+      width: 100%;
+      min-height: 220px;
+      margin: 0;
+      padding: 0.75rem 1rem;
+      border: none;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.45;
+      resize: vertical;
+      background: #fff;
+    }
+    textarea:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.75rem 1rem;
+      border-top: 1px solid var(--border);
+      background: #fafbfc;
+    }
+    button {
+      font: inherit;
+      cursor: pointer;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+    button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    button.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .meta {
+      font-size: 0.8125rem;
+      color: var(--muted);
+      margin-left: auto;
+      align-self: center;
+    }
+    .warnings {
+      margin: 0 1rem 1rem;
+      padding: 0.65rem 0.75rem;
+      font-size: 0.8125rem;
+      background: #fff8c5;
+      border: 1px solid #eac54f;
+      border-radius: 6px;
+      color: #744210;
+    }
+    .warnings strong { display: block; margin-bottom: 0.25rem; }
+    .warnings ul { margin: 0; padding-left: 1.2rem; }
+    iframe.preview {
+      width: 100%;
+      min-height: 420px;
+      border: none;
+      background: #fff;
+    }
+    .preview-wrap {
+      padding: 0;
+      min-height: 320px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HubSpot メールHTML 整形</h1>
+    <p>HubSpot のメール HTML を貼り付けると、ブランド・配信停止・住所を自動整形します。</p>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="input-heading">
+      <h2 id="input-heading">入力</h2>
+      <textarea id="input" spellcheck="false" placeholder="HubSpot HTML を貼り付け…"></textarea>
+      <div class="toolbar">
+        <button type="button" class="primary" id="btnRun">整形する</button>
+        <button type="button" id="btnClear">クリア</button>
+        <span class="meta" id="inputMeta"></span>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="output-heading">
+      <h2 id="output-heading">結果</h2>
+      <div id="warnings" class="warnings" hidden></div>
+      <div class="preview-wrap">
+        <iframe id="preview" class="preview" title="プレビュー" sandbox="allow-same-origin"></iframe>
+      </div>
+      <textarea id="output" readonly spellcheck="false" placeholder="整形後の HTML がここに表示されます"></textarea>
+      <div class="toolbar">
+        <button type="button" class="primary" id="btnCopy" disabled>コピー</button>
+        <span class="meta" id="outputMeta"></span>
+      </div>
+    </section>
+  </main>
+  <script type="module">
+    import { cleanHubSpotEmailHtml } from './hubspot-clean.js';
+
+    const input = document.getElementById('input');
+    const output = document.getElementById('output');
+    const preview = document.getElementById('preview');
+    const warningsEl = document.getElementById('warnings');
+    const inputMeta = document.getElementById('inputMeta');
+    const outputMeta = document.getElementById('outputMeta');
+    const btnRun = document.getElementById('btnRun');
+    const btnClear = document.getElementById('btnClear');
+    const btnCopy = document.getElementById('btnCopy');
+
+    let debounceTimer;
+
+    function updateMeta() {
+      const t = input.value;
+      const bytes = new TextEncoder().encode(t).length;
+      inputMeta.textContent = t ? `${bytes} バイト` : '';
+    }
+
+    function showWarnings(list) {
+      if (!list.length) {
+        warningsEl.hidden = true;
+        warningsEl.innerHTML = '';
+        return;
+      }
+      warningsEl.hidden = false;
+      warningsEl.innerHTML =
+        '<strong>注意</strong><ul>' + list.map((w) => `<li>${escapeHtml(w)}</li>`).join('') + '</ul>';
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function run() {
+      const raw = input.value;
+      if (!raw.trim()) {
+        output.value = '';
+        preview.removeAttribute('srcdoc');
+        btnCopy.disabled = true;
+        outputMeta.textContent = '';
+        showWarnings([]);
+        return;
+      }
+      const { html, warnings } = cleanHubSpotEmailHtml(raw);
+      output.value = html;
+      preview.srcdoc = html;
+      btnCopy.disabled = false;
+      const outBytes = new TextEncoder().encode(html).length;
+      outputMeta.textContent = `${outBytes} バイト`;
+      showWarnings(warnings);
+    }
+
+    function debouncedRun() {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(run, 400);
+    }
+
+    btnRun.addEventListener('click', run);
+    btnClear.addEventListener('click', () => {
+      input.value = '';
+      output.value = '';
+      preview.removeAttribute('srcdoc');
+      btnCopy.disabled = true;
+      inputMeta.textContent = '';
+      outputMeta.textContent = '';
+      showWarnings([]);
+    });
+
+    input.addEventListener('input', () => {
+      updateMeta();
+      debouncedRun();
+    });
+
+    btnCopy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(output.value);
+        btnCopy.textContent = 'コピーしました';
+        setTimeout(() => {
+          btnCopy.textContent = 'コピー';
+        }, 2000);
+      } catch {
+        output.select();
+        document.execCommand('copy');
+      }
+    });
+
+    updateMeta();
+  </script>
+</body>
+</html>
