@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml"><head>
+    <title></title>
+    
+    
+    
+    
+    
+<meta name="x-apple-disable-message-reformatting">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style type="text/css">body{margin:0!important;padding:0!important;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-size:16px!important;font-family:Arial,Helvetica,sans-serif;}table{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}img{border:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}a{text-decoration:underline;}p{margin:0;}</style>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    <w:WordDocument xmlns:w="urn:schemas-microsoft-com:office:word">
+      <w:DontUseAdvancedTypographyReadingMail/>
+    </w:WordDocument>
+  </xml>
+  
+  <style>
+    ul > li {
+      text-indent: -1em;
+    }
+  </style>
+<![endif]-->
+
+
+
+
+    
+
+
+
+
+
+
+      
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+  <!--[if !((mso)|(IE))]><!-- --><!--<![endif]--></head>
+  <body bgcolor="#ffffff" style="margin:0 !important; padding:0 !important; font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word">
+    
+    
+<!--[if gte mso 9]>
+<v:background xmlns:v="urn:schemas-microsoft-com:vml" fill="t">
+    <v:fill type="tile" size="100%,100%" color="#ffffff"/>
+</v:background>
+<![endif]-->
+
+    <div lang="ja" style="background-color:#ffffff" bgcolor="#ffffff">
+      <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0; padding:0; width:100% !important; min-width:320px !important; height:100% !important" width="100%" height="100%">
+        <tbody><tr>
+          <td valign="top" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding-top:20px">
+            <div style="color: inherit; font-size: inherit; line-height: inherit;">  <div id="section-0" style="padding-left:10px; padding-right:10px">
+
+    
+    
+      <div style="min-width:280px; max-width:600px; margin:0 auto; background-color:#ffffff" bgcolor="#ffffff">
+    
+    <!--[if (mso)|(IE)]>
+      <table align="center" style="width:600px;" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#ffffff">
+      <tr style="background-color:#ffffff;">
+    <![endif]-->
+
+    <!--[if (mso)|(IE)]>
+  <td valign="top" style="width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px">
+<![endif]-->
+<div id="column-0-0">
+  <div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/" target="_blank" style="color:#00a4bd">
+        <img alt="" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/%E6%A5%BD%E5%A4%A9%E7%94%A8%E3%83%AD%E3%82%B4%E9%95%B7%E6%96%B9%E5%BD%A21.jpg?width=1120&amp;upscale=true&amp;name=%E6%A5%BD%E5%A4%A9%E7%94%A8%E3%83%AD%E3%82%B4%E9%95%B7%E6%96%B9%E5%BD%A21.jpg" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><p style="line-height:175%">#L_NAME##F_NAME# 様<br>こんにちは！健康惣菜知久屋オンラインストアです。</p>
+<p data-start="153" data-end="200" style="line-height:175%">新生活応援！期間限定クーポン、ご利用いただけましたか？</p>
+<p data-start="153" data-end="200" style="line-height:175%">明日のお弁当のおかず、何にしよう？そんなお悩みを知久屋のお惣菜がお助けできるかもしれません。クーポンご利用は明日4/6（月）まで！</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+
+    </div>
+   
+  </div>
+  <div id="section-1" style="padding-left:10px; padding-right:10px">
+
+    
+    
+      <div style="min-width:280px; max-width:600px; margin:0 auto">
+    
+    <!--[if (mso)|(IE)]>
+      <table align="center" style="width:600px;" cellpadding="0" cellspacing="0" role="presentation">
+      <tr>
+    <![endif]-->
+
+    <!--[if (mso)|(IE)]>
+  <td valign="top" style="width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px">
+<![endif]-->
+<div id="column-1-0">
+  <div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/topics_detail.html?info_id=2663" target="_blank" style="color:#00a4bd">
+        <img alt="shinseikatsu" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/shinseikatsu.webp?width=1120&amp;upscale=true&amp;name=shinseikatsu.webp" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h2 style="margin:0; line-height:175%; font-size:22px">新生活応援<strong data-start="284" data-end="304">クーポン</strong></h2>
+<p style="line-height:175%">&nbsp; 税込5,000円以上のお買い上げで＼ 5％OFF ／</p>
+<p data-start="346" data-end="390" style="line-height:175%">【ご利用期間】<br data-start="353" data-end="356">2026年4月2日（木）～4月6日（月）</p>
+<p data-start="346" data-end="390" style="line-height:175%">※期間中1回限り</p>
+<p data-start="392" data-end="416" style="line-height:175%">【クーポンコード】<strong data-start="404" data-end="416">NEWLIFE2026</strong></p>
+<p data-start="418" data-end="468" style="line-height:175%">ご注文画面にて、クーポンコードをご入力ください。</p>
+<p data-start="418" data-end="468" style="line-height:175%">※お電話・FAXでのご注文は対象外です。</p></div></div></td></tr></tbody></table>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate!important">
+    <tbody><tr>
+      <td align="center" valign="middle" bgcolor="#852332" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; border-radius:8px; cursor:auto; background-color:#852332; mso-padding-alt:12px 30px">
+        <a href="https://chikuya.jp/topics_detail.html?info_id=2663" target="_blank" style="color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px 30px; display:block">
+          <strong style="color:#ffffff;font-weight:normal;text-decoration:none;font-style:normal;">詳しくはこちら</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/item/10035_01.html" target="_blank" style="color:#00a4bd">
+        <img alt="10035app" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/10035app.webp?width=1120&amp;upscale=true&amp;name=10035app.webp" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h3 style="font-size:17px; margin:0; line-height:175%"><span style="font-size: 22px;">知久屋のおかずセット</span></h3>
+<p data-start="231" data-end="277" style="line-height:175%">手間がかかる煮物おかず、重宝すること間違いなし</p></div></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/category/008/10032_09.html" target="_blank" style="color:#00a4bd">
+        <img alt="10032_09app" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/10032_09app.jpg?width=1120&amp;upscale=true&amp;name=10032_09app.jpg" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h3 style="font-size:17px; margin:0; line-height:175%"><span style="font-size: 22px;">お惣菜詰合せセット</span></h3>
+<p data-start="231" data-end="277" style="line-height:175%">知久屋のテッパンから新商品まで20品勢ぞろい！</p></div></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/item/10069_01.html" target="_blank" style="color:#00a4bd">
+        <img alt="10069_01_app" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/10069_01_app.jpg?width=1120&amp;upscale=true&amp;name=10069_01_app.jpg" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h3 style="font-size:17px; margin:0; line-height:175%"><span style="font-size: 22px;">ドリアとスープのセット</span></h3>
+<p data-start="231" data-end="277" style="line-height:175%">クリームドリアは販売終了しましたが、他2種類まだまだあります</p></div></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/category/008/10040_06.html" target="_blank" style="color:#00a4bd">
+        <img alt="10040_05_app_2025" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/10040_05_app_2025.webp?width=1120&amp;upscale=true&amp;name=10040_05_app_2025.webp" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h3 style="font-size:17px; margin:0; line-height:175%"><span style="font-size: 22px;">お弁当おかずセット</span></h3>
+<p data-start="231" data-end="277" style="line-height:175%">お弁当の隙間、あともう1品に、コレ！</p></div></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/ext/mothersday.html" target="_blank" style="color:#00a4bd">
+        <img alt="母の日冷蔵惣菜のセット" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/10022_app.webp?width=1120&amp;upscale=true&amp;name=10022_app.webp" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><h3 style="font-size:17px; margin:0; line-height:175%"><span style="font-size: 22px;">2026年母の日セット</span></h3>
+<p data-start="231" data-end="277" style="line-height:175%">ご注文受付始まっています！お届けはもちろん5月でOK！お得な期間にお申込みください。</p>
+<p data-start="231" data-end="277" style="line-height:175%">&nbsp;</p>
+<p data-start="231" data-end="277" style="line-height:175%">4月から販売を開始した期間限定商品もございます。是非WEBサイトをご覧ください！</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+
+    </div>
+   
+  </div>
+  <div id="section_1769227368907" style="padding-left:10px; padding-right:10px">
+
+    
+    
+      <div style="min-width:280px; max-width:600px; margin:0 auto; background-color:#ffffff" bgcolor="#ffffff">
+    
+    <!--[if (mso)|(IE)]>
+      <table align="center" style="width:600px;" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#ffffff">
+      <tr style="background-color:#ffffff;">
+    <![endif]-->
+
+    <!--[if (mso)|(IE)]>
+  <td valign="top" style="width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px">
+<![endif]-->
+<div>
+    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate!important">
+    <tbody><tr>
+      <td align="center" valign="middle" bgcolor="#852332" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; border-radius:8px; cursor:auto; background-color:#852332; mso-padding-alt:12px 18px">
+        <a href="https://chikuya.jp/topics_detail.html?info_id=1508" target="_blank" style="color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px 18px; display:block">
+          <strong style="color:#ffffff;font-weight:normal;text-decoration:none;font-style:normal;">おすすめ期間限定商品を見る</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><p style="line-height:175%">本日のお知らせは以上です。今後とも当店をご愛顧のほど、よろしくお願い申し上げます。</p></div></div></td></tr></tbody></table>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><div style="color: inherit; font-size: inherit; line-height: inherit;"><p style="line-height:175%">----------------------------------------------</p>
+<p style="line-height:175%">なお、本メールはメルマガ会員様へ一斉送信を行っております。配信停止・送信先の変更等が必要な方は、ログイン後、マイページの会員情報から登録変更をお願いします。</p></div></div></td></tr></tbody></table>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate!important">
+    <tbody><tr>
+      <td align="center" valign="middle" bgcolor="#FFFFFF" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; border-radius:8px; cursor:auto; background-color:#FFFFFF; border:1px solid #852332; box-sizing:border-box; mso-padding-alt:12px 18px">
+        <a href="https://chikuya.jp/login.html" target="_blank" style="color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px 18px; display:block">
+          <strong style="color:#852332;font-weight:normal;text-decoration:none;font-style:normal;">マイページログイン</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+<div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align:center; padding:10px 20px; font-size:0px">
+        <a href="https://chikuya.jp/" target="_blank" style="color:#00a4bd">
+        <img alt="看板" src="https://244882835.fs1.hubspotusercontent-na2.net/hub/244882835/hubfs/%E7%9C%8B%E6%9D%BF.jpg?width=1120&amp;upscale=true&amp;name=%E7%9C%8B%E6%9D%BF.jpg" style="outline:none; text-decoration:none; border:none; max-width:100%; font-size:16px" width="560" align="middle" class="stretch-on-mobile">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" align="center" style="width: auto; text-align: center; margin: 0 auto; ">
+  <tbody>
+    <tr>
+      <td class="social-network-cell" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word">
+        <table role="presentation" align="center" style="width: auto; text-align: center; margin: 0 auto; ">
+          <tbody>
+            <tr>
+              <td class="display_block_on_small_screens" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:8px 15px; line-height:1; vertical-align:middle" valign="middle">
+                <a href="https://www.instagram.com/chikuya_tsuhan/" style="color:#00a4bd; text-decoration:none !important" target="_blank"><img src="https://hs-244882835.f.hubspotfree-na2.net/hs/hsstatic/TemplateAssets/static-1.262/img/hs_default_template_images/modules/Follow+Me+-+Email/instagram_circle_color.png" alt="Instagram" height="40" style="outline:none; text-decoration:none; border:none; width:auto!important; height:40px!important; vertical-align:middle" valign="middle" width="auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class="social-network-cell" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word">
+        <table role="presentation" align="center" style="width: auto; text-align: center; margin: 0 auto; ">
+          <tbody>
+            <tr>
+              <td class="display_block_on_small_screens" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:8px 15px; line-height:1; vertical-align:middle" valign="middle">
+                <a href="https://x.com/chikuya_tsuhan" style="color:#00a4bd; text-decoration:none !important" target="_blank"><img src="https://hs-244882835.f.hubspotfree-na2.net/hs/hsstatic/TemplateAssets/static-1.262/img/hs_default_template_images/modules/Follow+Me+-+Email/twitter_circle_color.png" alt="X" height="40" style="outline:none; text-decoration:none; border:none; width:auto!important; height:40px!important; vertical-align:middle" valign="middle" width="auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class="social-network-cell" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word">
+        <table role="presentation" align="center" style="width: auto; text-align: center; margin: 0 auto; ">
+          <tbody>
+            <tr>
+              <td class="display_block_on_small_screens" align="center" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:8px 15px; line-height:1; vertical-align:middle" valign="middle">
+                <a href="https://www.facebook.com/profile.php?id=100091584343153" style="color:#00a4bd; text-decoration:none !important" target="_blank"><img src="https://hs-244882835.f.hubspotfree-na2.net/hs/hsstatic/TemplateAssets/static-1.262/img/hs_default_template_images/modules/Follow+Me+-+Email/facebook_circle_color.png" alt="Facebook" height="40" style="outline:none; text-decoration:none; border:none; width:auto!important; height:40px!important; vertical-align:middle" valign="middle" width="auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+
+    </div>
+   
+  </div>
+  <div id="section_1769227646920" style="padding-left:10px; padding-right:10px">
+
+    
+    
+      <div style="min-width:280px; max-width:600px; margin:0 auto; background-color:#ffffff" bgcolor="#ffffff">
+    
+    <!--[if (mso)|(IE)]>
+      <table align="center" style="width:600px;" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#ffffff">
+      <tr style="background-color:#ffffff;">
+    <![endif]-->
+
+    <!--[if (mso)|(IE)]>
+  <td valign="top" style="width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="300" cellpadding="0" cellspacing="0" style="width:300px">
+<![endif]-->
+<div>
+    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate!important">
+    <tbody><tr>
+      <td align="center" valign="middle" bgcolor="#FFFFFF" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; border-radius:8px; cursor:auto; background-color:#FFFFFF; border:1px solid #852332; box-sizing:border-box; mso-padding-alt:12px 18px">
+        <a href="https://www.chikuya.co.jp/" target="_blank" style="color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px 18px; display:block">
+          <strong style="color:#852332;font-weight:normal;text-decoration:none;font-style:normal;">知久屋公式HP</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign="top" style="width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="300" cellpadding="0" cellspacing="0" style="width:300px">
+<![endif]-->
+<div>
+    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate!important">
+    <tbody><tr>
+      <td align="center" valign="middle" bgcolor="#FFFFFF" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; border-radius:8px; cursor:auto; background-color:#FFFFFF; border:1px solid #852332; box-sizing:border-box; mso-padding-alt:12px 18px">
+        <a href="https://chikuya.jp/" target="_blank" style="color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px 18px; display:block">
+          <strong style="color:#852332;font-weight:normal;text-decoration:none;font-style:normal;">知久屋オンラインストア</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+
+    </div>
+   
+  </div>
+  <div id="section_1769227305551" style="padding-left:10px; padding-right:10px">
+
+    
+    
+      <div style="min-width:280px; max-width:600px; margin:0 auto; background-color:#ffffff" bgcolor="#ffffff">
+    
+    <!--[if (mso)|(IE)]>
+      <table align="center" style="width:600px;" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#ffffff">
+      <tr style="background-color:#ffffff;">
+    <![endif]-->
+
+    <!--[if (mso)|(IE)]>
+  <td valign="top" style="width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px">
+<![endif]-->
+<div>
+    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" class="" style=""><tbody><tr><td style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; padding:10px 20px"><div style="color: inherit; font-size: inherit; line-height: inherit;"><table role="presentation" class="email-footer" width="100%" cellpadding="0" cellspacing="0" style="font-family:Arial, sans-serif; font-size:12px; line-height:135%; color:#23496d; margin-bottom:0; padding:0">
+  <tbody>
+    <tr>
+      <td align="center" valign="top" style="font-family:Arial, sans-serif; font-size:16px; color:#23496d; word-break:break-word; text-align:center; margin-bottom:0; line-height:135%; padding:10px 20px">
+        <p style="font-family:Arial, sans-serif;font-size:16px;font-weight:normal;text-decoration:none;font-style:normal;color:#23496d">健康惣菜知久屋オンラインストア<br>〒431-1104 静岡県浜松市中央区桜台1-2-1<br>フリーコール：0120-375-595（日祝除く：9時-16時）</p>
+        
+      </td>
+    </tr>
+  </tbody>
+</table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+
+    </div>
+   
+  </div>
+
+</div>
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+  
+</body></html>

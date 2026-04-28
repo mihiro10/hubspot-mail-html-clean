@@ -1,0 +1,13 @@
+{
+  "name": "html-sorter-hubspot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node verify.mjs && python3 verify.py",
+    "verify": "node verify.mjs",
+    "verify:py": "python3 verify.py"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  }
+}
